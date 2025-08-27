@@ -1,0 +1,29 @@
+Rješavanje zadatka 1 iz LV6
+
+Zadano je Graf tako da je najprije zapisan broj čvorova N, nakon toga slijedi N naziva čvorova, a nakon toga NxN težina bridova, od kojih vrijednost -1 predstavlja nepostojanje brida.
+
+Zadan je i početni čvor P (tako da je 1<=P<=N)
+
+Traži se ispis obilaksa po širini i po dubini (BFS i DFS) iz čvora P.
+
+PRIMJER ULAZA U PROGRAM:
+
+4
+
+A B C D
+
+-1 2 -1 -1
+
+2 -1 -1 -1
+
+-1 -1 -1 4
+
+-1-1 4 -1
+
+1
+
+PRIMJER IZLAZA:
+
+A B 
+
+(Treba označiti pa vidjeti da je ispisani string "A B ", znači čitamo: "A razmak B razmak", što znači iza svakog imena čvora ispisuje se i razmak, jer je zapravo tako i programski lakše napraviti)
